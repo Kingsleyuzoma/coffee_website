@@ -63,7 +63,7 @@ const page = () => {
                     Phone
                   </h3>
                   <p className="text-gray-600 text-sm">
-                    +1 (234) 567-890
+                    +1 (234) 123-456
                   </p>
                 </div>
               </div>
